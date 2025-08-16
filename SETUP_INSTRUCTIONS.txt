@@ -1,0 +1,32 @@
+# CI Store - Quick Setup Guide
+
+## 1. Extract Files
+Extract all files to your web server directory (e.g., htdocs, www, public_html)
+
+## 2. Database Setup
+1. Create a MySQL database named 'ci_store'
+2. Import the database: mysql -u root -p ci_store < database/ci_store.sql
+
+## 3. Configuration
+1. Copy 'env' to '.env'
+2. Update database credentials in .env file
+3. Update Razorpay keys in app/Controllers/Api/Checkout.php
+
+## 4. Permissions
+chmod -R 777 public/assets/uploads/
+chmod -R 777 writable/
+
+## 5. Install Dependencies (Optional)
+composer install
+
+## 6. Access Application
+URL: http://localhost/your-project-name/public/
+Login: admin / admin123
+
+## 7. Test Payment
+Use Razorpay test cards:
+- Success: 4111 1111 1111 1111
+- CVV: Any 3 digits
+- Expiry: Any future date
+
+For detailed setup instructions, see README.md
