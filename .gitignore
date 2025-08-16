@@ -126,6 +126,6 @@ _modules/*
 /phpunit*.xml
 
 rzp.csv
-SETUP_INTSRUCTION.txt
+SETUP_INTSRUCTIONS.txt
 PROJECT_OVERVIEW.txt
 hash.php
